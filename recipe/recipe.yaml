@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: apprise
-  version: "2.3.0"
+  version: "2.4.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apprise-${{ version }}.tar.gz
-  sha256: 359b37320cb7cd169a57a475346bfeaccdb5074b307c6abaa3af7b62790b1b52
+  sha256: 972116d8ca674512b2e5408ad2d39200d887db4dd5861c711f0ccca2ba24305b
 
 build:
   number: 0
